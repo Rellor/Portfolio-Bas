@@ -526,6 +526,42 @@ export const projects = [
       },
     ],
   },
+  {
+    id: "habits",
+    title: "Habits",
+    windowTitle: "Habits - habit tracker",
+    heading: "Habits",
+    meta: "2026 - Side project - React/Next.js/TypeScript - Tailwind CSS - IndexedDB (Dexie) - Web Push",
+    icon: { src: "/HabitsIcon.png", alt: "Habits Icon" },
+    layout: PROJECT_LAYOUT,
+    blocks: [
+      { type: "image", src: "/habits/WorkContentHabits1.png", alt: "Habits app: today screen, habit details and stats" },
+      {
+        type: "text",
+        content: (
+          <Text variant="body">
+            A habit tracker I made for my own iPhone. It&apos;s a web app (PWA) that you add to your home screen,
+            so it opens full screen and works offline. It&apos;s live at{" "}
+            <Link href="https://habits.basderoller.com">habits.basderoller.com</Link>.
+          </Text>
+        ),
+      },
+      {
+        type: "text",
+        text: "A habit can be a simple yes or no, a count like 8 glasses of water, or a timer. It can repeat every day, on certain weekdays or a few times per week. You tap a card to complete it. When everything for the day is done you get confetti.",
+      },
+      { type: "image", src: "/habits/WorkContentHabits2.png", alt: "Habits app in dark mode with confetti and stats" },
+      {
+        type: "text",
+        text: "All data stays on the phone in IndexedDB, so there is no account. There are streaks, a habit strength score, history and stats per habit, a backup export and reminders through Web Push. You can even draw your own icon.",
+      },
+      { type: "image", src: "/habits/WorkContentHabits3.png", alt: "Habits app with the undo message after completing a habit" },
+      {
+        type: "text",
+        text: "I built it together with AI (Claude), which did a lot of the coding. The idea, the choices and the testing on my own phone were mine.",
+      },
+    ],
+  },
 ];
 
 /**
@@ -543,6 +579,11 @@ export const projectGroups = [
     id: "fyris",
     title: "Work - Fyris",
     projectIds: ["metis", "echo", "stakecircle", "kloosterkerk"],
+  },
+  {
+    id: "side",
+    title: "Side projects",
+    projectIds: ["habits"],
   },
   {
     id: "school",
