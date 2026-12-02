@@ -57,8 +57,7 @@ export const projects = [
         content: (
           <Text variant="body">
             Framna rebuilt the website of Raleigh-Durham International Airport.
-            The old site was hard to use and even harder to change. The new one
-            runs on Contentful with a new design system. It&apos;s live at{" "}
+            The new one runs on Contentful with a new design system. It&apos;s live at{" "}
             <Link href="https://www.rdu.com">rdu.com</Link>.
           </Text>
         ),
@@ -140,7 +139,7 @@ export const projects = [
       },
       {
         type: "text",
-        text: "The design was made in Figma and built in Next.js with Tailwind CSS. Radix UI handles the interactive parts and the icons come from Lucide. The site comes in Dutch and English. Visitors are counted with Umami and that needs no cookies.",
+        text: "The design was made in Figma and built in Next.js with Tailwind CSS. Radix UI handles the interactive parts and the icons come from Lucide. The site comes in Dutch and English.",
       },
     ],
   },
