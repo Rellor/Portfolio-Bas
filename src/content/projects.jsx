@@ -91,8 +91,8 @@ export const projects = [
         type: "text",
         content: (
           <Text variant="body">
-            Richmond International Airport was the second airport site at
-            Framna. It&apos;s live at{" "}
+            Framna built the new website of Richmond International Airport.
+            It&apos;s live at{" "}
             <Link href="https://flyrichmond.com">flyrichmond.com</Link>.
           </Text>
         ),
@@ -104,7 +104,7 @@ export const projects = [
       },
       {
         type: "text",
-        text: "The design came from another agency. We built it as a Contentful website so the airport can manage its own content. Most of my time went into the flight list and the flight details. Parking availability, search and the accessibility of the forms came next.",
+        text: "The design came from another agency. Framna built it on Contentful so the airport can manage its own content. My part included the flight list and the flight details. I also worked on parking availability and search. Making the forms more accessible was part of it too.",
       },
       {
         type: "image",
@@ -113,7 +113,7 @@ export const projects = [
       },
       {
         type: "text",
-        text: "Both airports share the same foundation so a lot of the RDU work could be reused. For the launch the redirects from the old site and the security settings needed work too.",
+        text: "For the launch there was also work on the redirects from the old site and on the security settings.",
       },
     ],
   },
