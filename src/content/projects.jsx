@@ -57,8 +57,7 @@ export const projects = [
         content: (
           <Text variant="body">
             Framna rebuilt the website of Raleigh-Durham International Airport.
-            The old site was hard to use and even harder to change. The new one
-            runs on Contentful with a new design system. It&apos;s live at{" "}
+            The new one runs on Contentful with a new design system. It&apos;s live at{" "}
             <Link href="https://www.rdu.com">rdu.com</Link>.
           </Text>
         ),
@@ -83,22 +82,37 @@ export const projects = [
     layout: PROJECT_LAYOUT,
     blocks: [
       {
+        type: "image",
+        src: "/ric/home.jpg",
+        alt: "The home page of Richmond International Airport with a photo of the terminal and the flight tracker below it",
+      },
+      {
         type: "text",
         content: (
           <Text variant="body">
-            Richmond International Airport was the second airport site at
-            Framna. It&apos;s live at{" "}
+            Framna built the new website of Richmond International Airport.
+            It&apos;s live at{" "}
             <Link href="https://flyrichmond.com">flyrichmond.com</Link>.
           </Text>
         ),
       },
       {
-        type: "text",
-        text: "The design came from another agency. We built it as a Contentful website so the airport can manage its own content. Most of my time went into the flight list and the flight details. Parking availability, search and the accessibility of the forms came next.",
+        type: "image",
+        src: "/ric/flights.jpg",
+        alt: "The flights page with the departures and arrivals tabs, a search field and a list of today's flights",
       },
       {
         type: "text",
-        text: "Both airports share the same foundation so a lot of the RDU work could be reused. For the launch the redirects from the old site and the security settings needed work too.",
+        text: "The design came from another agency. Framna built it on Contentful so the airport can manage its own content. My part included the flight list and the flight details. I also worked on parking availability and search. Making the forms more accessible was part of it too.",
+      },
+      {
+        type: "image",
+        src: "/ric/widgets.jpg",
+        alt: "The home page widgets: the flight tracker, parking availability per garage and the security wait times",
+      },
+      {
+        type: "text",
+        text: "For the launch there was also work on the redirects from the old site and on the security settings.",
       },
     ],
   },
@@ -125,7 +139,7 @@ export const projects = [
       },
       {
         type: "text",
-        text: "The design was made in Figma and built in Next.js with Tailwind CSS. Radix UI handles the interactive parts and the icons come from Lucide. The site comes in Dutch and English. Visitors are counted with Umami and that needs no cookies.",
+        text: "The design was made in Figma and built in Next.js with Tailwind CSS. Radix UI handles the interactive parts and the icons come from Lucide. The site comes in Dutch and English.",
       },
     ],
   },
