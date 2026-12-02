@@ -83,6 +83,11 @@ export const projects = [
     layout: PROJECT_LAYOUT,
     blocks: [
       {
+        type: "image",
+        src: "/ric/home.jpg",
+        alt: "The home page of Richmond International Airport with a photo of the terminal and the flight tracker below it",
+      },
+      {
         type: "text",
         content: (
           <Text variant="body">
@@ -93,8 +98,18 @@ export const projects = [
         ),
       },
       {
+        type: "image",
+        src: "/ric/flights.jpg",
+        alt: "The flights page with the departures and arrivals tabs, a search field and a list of today's flights",
+      },
+      {
         type: "text",
         text: "The design came from another agency. We built it as a Contentful website so the airport can manage its own content. Most of my time went into the flight list and the flight details. Parking availability, search and the accessibility of the forms came next.",
+      },
+      {
+        type: "image",
+        src: "/ric/widgets.jpg",
+        alt: "The home page widgets: the flight tracker, parking availability per garage and the security wait times",
       },
       {
         type: "text",
